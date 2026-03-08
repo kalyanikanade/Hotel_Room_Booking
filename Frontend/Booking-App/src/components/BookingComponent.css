@@ -1,0 +1,118 @@
+/* ===== Booking Container ===== */
+
+.booking-container {
+  max-width: 420px;
+  margin: 120px auto 40px auto;   /* 👈 navbar ke niche laane ke liye */
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Calendar Header (Month + Arrows) ===== */
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.calendar-header h2 {
+  font-size: 1.3rem;
+  margin: 0;
+  font-weight: bold;
+  color: #2b3637;
+}
+
+.calendar-header button {
+  background: #f8b996;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: 0.2s ease;
+}
+
+.calendar-header button:hover {
+  background-color: #101a1b;
+  color: #f8b996;
+}
+
+/* ===== Calendar Grid ===== */
+
+.calendar-days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+}
+
+/* ===== Individual Day Box ===== */
+
+.calendar-day {
+  background: #2b3637;
+  color: white;
+  padding: 10px 0;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: 0.2s ease;
+}
+
+.calendar-day:hover {
+  background-color: #f8b996;
+  color: #101a1b;
+}
+
+/* ===== Selected Date ===== */
+
+.calendar-day.selected {
+  background: #f8b996;
+  color: #101a1b;
+  font-weight: bold;
+}
+
+/* ===== Overflow Days (Previous / Next Month) ===== */
+
+.calendar-day.overflow {
+  background: #1a2223;
+  color: #777;
+}
+
+.calendar-day.overflow.selected {
+  background: #f8b996aa;
+  color: #101a1b;
+}
+
+/* ===== Book Rooms Button ===== */
+
+.book-rooms-button {
+  margin-top: 20px;
+  background: #101a1b;
+  color: #f8b996;
+  border: none;
+  padding: 12px;
+  cursor: pointer;
+  width: 100%;
+  font-size: 1rem;
+  border-radius: 6px;
+  transition: 0.2s ease;
+}
+
+.book-rooms-button:hover {
+  background-color: #f8b996;
+  color: #101a1b;
+}
+
+/* ===== Error Message ===== */
+
+.error-message {
+  color: #ff4d4d;
+  background-color: #ffebeb;
+  padding: 10px;
+  border-radius: 5px;
+  margin-top: 12px;
+  text-align: center;
+}
